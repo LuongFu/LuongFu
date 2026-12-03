@@ -34,11 +34,11 @@
 </table>
 
   ## Facts
-  My favorite quote: “You've gotta dance like there's nobody watching,
-                      Love like you'll never be hurt,
-                      Sing like there's nobody listening,
-                      And live like it's heaven on earth.”
-                                                  ― William W. Purkey ―
+  My favorite quote: “You've gotta dance like there's nobody watching,\n
+                      Love like you'll never be hurt,\n
+                      Sing like there's nobody listening,\n
+                      And live like it's heaven on earth.”\n
+                                                 \t\t\t\t\t\t\t\t ― William W. Purkey ―
 
   ##  Experience 
   I have 4 months internship and experience at FPT Software Da Nang by using ASP.NET, TypeScript, VueJs hands-on BMS (Business Management System) with FSO workflow. <br>
