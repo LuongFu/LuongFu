@@ -11,7 +11,7 @@
       <td style="width:50%;"><img src="https://github.com/LuongFu/LuongFu/blob/main/.github/images/Teto-kasane-nig.gif" alt="Profile Image" style="width:200px;"></td>
       <td style="width:50%;">
         <h2>Luong Minh Phu</h2>
-          <p> A programmer, software architect. Likes reading manga, listening to music and playing games (Honkai: Star Rail, Valorant, Palworld, Counter Strike 2).</p>
+          <p> A programmer, software architect. Likes reading manga, listening to music and playing games (Honkai: Star Rail, Deadlock, Counter Strike 2).</p>
           <!-- <p> My current version: 20.8.</p> -->
           <p> My current version: <!--START_VERSION-->20.12<!--END_VERSION-->.</p>
           <p> Personality: I am He/Him/Potato.</p>
@@ -32,11 +32,16 @@
     <tr><td><img src="https://github.com/LuongFu/LuongFu/blob/main/.github/images/Logo FU-DEVER.jpg" alt="Club Image" style="width: 100px;"></td><td><h2>Member at FU-DEVER - FPT Developer Club </h2></td><td>2024 - 2026</td></tr>
   </tbody>
 </table>
-  ##  Facts
-  My favorite quote: "To be, or not to be, that is the question." — William Shakespeare
+
+  ## Facts
+  My favorite quote: “You've gotta dance like there's nobody watching,
+                      Love like you'll never be hurt,
+                      Sing like there's nobody listening,
+                      And live like it's heaven on earth.”
+                                                  ― William W. Purkey ―
 
   ##  Experience 
-  I have few experience in parts related to C#, Java, HTML, CSS,... <br>
+  I have 4 months internship and experience at FPT Software Da Nang by using ASP.NET, TypeScript, VueJs hands-on BMS (Business Management System) with FSO workflow. <br>
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
