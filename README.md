@@ -41,7 +41,7 @@
                                                Sing like there's nobody listening, 
                                                And live like it's heaven on earth.”
                                                                                                           
-                                                                                           ― William W. Purkey ―
+                                                                                                     ― William W. Purkey ―
 
   ##  Experience 
   I have 4 months internship and experience at FPT Software Da Nang by using ASP.NET, TypeScript, VueJs hands-on BMS (Business Management System) with FSO workflow. <br>
