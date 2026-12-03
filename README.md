@@ -34,7 +34,9 @@
 </table>
 
   ## Facts
-  My favorite quote: “You've gotta dance like there's nobody watching, love like you'll never be hurt, sing like there's nobody listening, and live like it's heaven on earth.”
+  My favorite quote: 
+  
+  ― “You've gotta dance like there's nobody watching, love like you'll never be hurt, sing like there's nobody listening, and live like it's heaven on earth.” ―
                       
                        ― William W. Purkey ―
 
