@@ -37,25 +37,51 @@ def header(t, profile, hub=None):
 .in{opacity:0;animation:rise .7s ease-out forwards}
 .d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}
 """
-    g = [f'<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">'
-         f'<circle cx="2" cy="2" r="1.1" fill="{t["border"]}"/></pattern>'
-         f'<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="{t["page"]}" stop-opacity="1"/>'
-         f'<stop offset=".55" stop-color="{t["page"]}" stop-opacity=".2"/>'
-         f'<stop offset="1" stop-color="{t["page"]}" stop-opacity="0"/></linearGradient></defs>',
-         f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{t["page"]}" stroke="{t["border"]}"/>',
-         f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="12" fill="url(#dots)" opacity="{t["grid_op"]}"/>',
-         f'<rect x="1" y="1" width="760" height="{H-2}" rx="12" fill="url(#fade)"/>']
-    g.append(f'<defs><linearGradient id="tide"><stop stop-color="{t["primary"]}"/>'
-             f'<stop offset=".55" stop-color="#478aea"/><stop offset="1" stop-color="#fb8965"/></linearGradient></defs>')
+    # Keep the high-contrast end of the gradient beneath the rotating text.
+    from .core import _lum
+    dark = _lum(t["page"]) < .5
+    ink, plum, amber, gold, butter = "#20142E", "#563052", "#F69647", "#FFD34C", "#FFF4BF"
+    if dark:
+        t = dict(t, primary=gold, link="#FFDE86", text="#FFFFFF", secondary="#FFF4F7",
+                 border="#FFE2AC", card=ink, success=amber, on_primary=ink)
+        stops = [(0, butter), (.14, gold), (.29, amber), (.43, "#AE5961"), (.59, plum), (.88, "#301C45")]
+    else:
+        t = dict(t, primary=plum, link="#492145", text=ink, secondary="#442044",
+                 border=plum, card="#FFFBEB", success="#B54645", on_primary=butter)
+        stops = [(0, "#FFF6CB"), (.31, "#FFEA95"), (.54, gold), (.73, "#FFAA60"), (.88, "#DE8088"), (1, "#885682")]
+    wave = ("#C29CE5", gold, butter) if dark else (plum, "#D36D34", butter)
+    ramp = "".join(f'<stop offset="{pos}" stop-color="{color}"/>' for pos, color in stops)
+    g = [f"""<defs>
+        <linearGradient id="sky" x1="{1 if dark else 0}" y1="0" x2="{0 if dark else 1}" y2=".65">
+          {ramp}
+        </linearGradient>
+        <linearGradient id="haze" x1="0" x2=".83">
+          <stop stop-color="{t['card']}" stop-opacity="{.59 if dark else .54}"/>
+          <stop offset=".52" stop-color="{t['card']}" stop-opacity="{.45 if dark else .38}"/>
+          <stop offset="1" stop-color="{t['card']}" stop-opacity="0"/>
+        </linearGradient>
+        <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="{t['secondary']}" opacity=".12"/>
+        </pattern>
+        <linearGradient id="tide">
+          <stop stop-color="{wave[0]}"/>
+          <stop offset=".54" stop-color="{wave[1]}"/>
+          <stop offset="1" stop-color="{wave[2]}"/>
+        </linearGradient>
+        <clipPath id="frame"><rect width="{W}" height="{H}" rx="14"/></clipPath>
+        </defs><g clip-path="url(#frame)">"""]
+    for layer in ("sky", "dots", "haze"):
+        g.append(f'<rect width="{W}" height="{H}" fill="url(#{layer})"/>')
     for i in range(13):
         g.append(f'<path d="M1 {301+i*2} Q190 {257+i*4} 385 {302+i*2} T765 {304+i*2} '
-                 f'T1199 {294+i*3}" fill="none" stroke="url(#tide)" opacity=".25" stroke-width="1.1"/>')
+                 f'T1199 {294+i*3}" fill="none" stroke="url(#tide)" opacity=".48" stroke-width="1.1"/>')
     text_w = 620
     if hub:
         g += _hub(t, hub)
     else:
         text_w = 1080
 
+    g.append("</g>")
     x0 = 64
     kicker = profile.get("kicker", "")
     if kicker:
