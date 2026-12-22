@@ -1,12 +1,20 @@
-  <div align="center">
-      <!-- <img src=".github/images/background_github.png" style="width=100%; align=center" alt=Profile Image /> -->
-      <img width="100%" align=center alt="image" src="https://github.com/user-attachments/assets/11665e55-bc91-400e-84ab-ff615cafce43" />
-<!--     <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500"> -->
-      <h2 align="center"> こんにちは～ I'm Fu! Nice to meet you!</h2>
-      </a>
-  </div>
+<!-- Edit profile.toml or the CUSTOM block below. -->
 
-  ##  About me 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img alt="Luong Minh Phu. @LuongFu  ·  Software Developer. I work with C# and .NET, TypeScript and Vue, Java, Flutter." src="./assets/header-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuongFu/LuongFu/profile-live/skyline-dark.svg"><img alt="Đà Nẵng · Dragon Bridge over the Hàn River" src="https://raw.githubusercontent.com/LuongFu/LuongFu/profile-live/skyline-light.svg" width="100%"></picture>
+
+### Contributions
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuongFu/LuongFu/profile-live/stats-dark.svg"><img alt="Contribution stats for the last 12 months, updated twice an hour." src="https://raw.githubusercontent.com/LuongFu/LuongFu/profile-live/stats-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuongFu/LuongFu/profile-live/settle-dark.svg"><img alt="Contribution calendar of the last 12 months; it settles into weekly bars of active days and rebuilds." src="https://raw.githubusercontent.com/LuongFu/LuongFu/profile-live/settle-light.svg" width="100%"></picture>
+
+<!-- CUSTOM:START -->
+<h2 align="center"> こんにちは～ I'm Fu! Nice to meet you!</h2>
+
+
+  ##  About me
   <table style="width:100%; text-align:center;">
     <tr>
       <td style="width:50%;"><img src="https://github.com/LuongFu/LuongFu/blob/main/.github/images/Teto-kasane-nig.gif" alt="Profile Image" style="width:200px;"></td>
@@ -35,16 +43,16 @@
 </table>
 
   ## Facts
-  My favorite quote: 
-  
+  My favorite quote:
+
                                               “You've gotta dance like there's nobody watching,
-                                               Love like you'll never be hurt, 
-                                               Sing like there's nobody listening, 
+                                               Love like you'll never be hurt,
+                                               Sing like there's nobody listening,
                                                And live like it's heaven on earth.”
-                                                                                                          
+
                                                                                                      ― William W. Purkey ―
 
-  ##  Experience 
+  ##  Experience
   I have 4 months internship and experience at FPT Software Da Nang by using ASP.NET, TypeScript, VueJs hands-on BMS (Business Management System) with FSO workflow. <br>
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
@@ -90,25 +98,30 @@
   <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuongFu&layout=compact&theme=dracula&hide_border=true&bg_color=2c1d2c"/>
 </p> -->
 
+<details>
+<summary>Activity graph and contribution snake</summary>
+
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuongFu&theme=dracula&hide_border=true&bg_color=2c1d2c" width="90%"/>
 </p>
 
-  ##  Github Contributions
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LuongFu/LuongFu/blob/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/LuongFu/LuongFu/blob/output/github-contribution-grid-snake.svg">
     <img alt="github contribution grid snake animation" src="https://github.com/LuongFu/LuongFu/blob/output/github-contribution-grid-snake.svg">
   </picture>
 
+</details>
+
   ## MY BIGGEST PROJECT
   <div align="center">
       <a href="https://github.com/LuongFu">
-      <a href="https://github.com/marketplace/actions/update-image-readme">
       <!--START_SECTION:update_image-->
   <img src=https://raw.githubusercontent.com/LuongFu/LuongFu/main/.github/images/project-image.png height=auto width=auto align=center alt=Project Image />
   <!--END_SECTION:update_image-->
+      </a>
   </div>
 
   ##
   `If you have any questions or simply want to talk about your day, I'm always ready to hear from you. I'm always here, waiting for you!🍀🍀🍀`
+<!-- CUSTOM:END -->

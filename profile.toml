@@ -1,0 +1,30 @@
+sections = ["header", "city", "contributions"]
+
+[profile]
+handle = "LuongFu"
+name = "Luong Minh Phu"
+kicker = "@LuongFu  ·  Software Developer"
+build_prefix = "I work with"
+words = ["C# and .NET.", "TypeScript and Vue.", "Java.", "Flutter."]
+theme = "slate"
+accent = "#5353C9"
+credit = false
+
+[hub]
+center = "Fu"
+inputs = ["C#", "TS", "Java", "Dart"]
+outputs = ["Web", "APIs", "Mobile"]
+
+[contributions]
+stats = true
+settle = true
+
+[city]
+name = "Đà Nẵng"
+heading = ""
+preset = "danang"
+lat = 16.061
+lon = 108.227
+timezone = "Asia/Ho_Chi_Minh"
+creatures = ["boats"]
+seasons = []
