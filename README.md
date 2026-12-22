@@ -99,11 +99,11 @@
 </p> -->
 
 <details>
-<summary>Activity graph and contribution snake</summary>
-
+<summary>Contribution snake</summary>
+<!-- 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuongFu&theme=dracula&hide_border=true&bg_color=2c1d2c" width="90%"/>
-</p>
+</p> -->
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LuongFu/LuongFu/blob/output/github-contribution-grid-snake-dark.svg">
